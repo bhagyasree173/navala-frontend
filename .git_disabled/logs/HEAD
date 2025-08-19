@@ -1,0 +1,3 @@
+0000000000000000000000000000000000000000 4aec01b2fa30f9565fdff9f65ca7cf0a27a49182 Bhagyasree <bhagyasreesendh@gmail.com> 1746862405 +0530	commit (initial): Add Login and Signup pages with modern UI design and animations
+4aec01b2fa30f9565fdff9f65ca7cf0a27a49182 4f59a5edbe5791a37a401246fb2359251c2382e2 Bhagyasree <bhagyasreesendh@gmail.com> 1746863478 +0530	commit: Fix: Update build configuration for Vercel deployment
+4f59a5edbe5791a37a401246fb2359251c2382e2 674712b44281eebc2f6a797ff9ff7946505a47b2 Bhagyasree <bhagyasreesendh@gmail.com> 1746863702 +0530	commit: Fix: Update Vercel deployment configuration to resolve permission issues
